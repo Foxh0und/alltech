@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html dir="ltr" lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AllTech - Home Tech Support & Networking Solutions</title>
+
+        <!-- Remove these two lines below on the final edition, when you are going to upload the project online, and then run 'npm run build' in the terminal to create the final production version in the dist folder -->
+        <script defer src="dist/js/app.js"></script>
+        <link href="dist/js/../css/styles.css" rel="stylesheet">
+        <!-- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- -->
+    </head>
+
+    <body>
+        <header class="header" id="header">
+            <nav class="nav container">
+                <a class="nav__logo" href="#">
+                    <img src="src/images/logo.jpg" alt="AllTech Logo" class="nav__logo-img">
+                </a>
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a class="nav__link" href="#home">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#about">About us</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#support">Support</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#services">Services</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#contact">Contact us</a>
+                        </li>
+                        <i class="change-theme bi bi-toggle-off" id="theme-button"></i>
+                    </ul>
+                </div>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="bi bi-list-nested"></i>
+                </div>
+
+                <a class="button button__header" href="#contact">Get Support</a>
+            </nav>
+        </header>
+
+        <section class="home section" id="home">
+            <div class="home__container container">
+                <article class="svg__img home__img" id="img1"></article>
+
+                <article class="home__info">
+                    <h1 class="home__title">
+                        Your Complete Tech Solution <br>
+                        <span>Home & Business</span>
+                    </h1>
+                    <p class="home__description">
+                        Professional home tech support, networking solutions, and communication services. We make technology work for you with expert installation, configuration, and ongoing support.
+                    </p>
+                    <a href="#services" class="button">Our Services</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="about__container container">
+                <article class="about__info">
+                    <h1 class="section__title">
+                        Technology Made Simple <br>
+                        <span>About us</span>
+                    </h1>
+                    <p class="about__description">
+                        AllTech is your trusted partner for all home and small business technology needs. With years of experience in tech support, networking, and communications, we deliver reliable solutions that keep you connected and productive. Our certified technicians are committed to providing exceptional service and support.
+                    </p>
+                </article>
+
+                <article class="svg__img about__img" id="img2"></article>
+            </div>
+        </section>
+
+        <section class="support section" id="support">
+            <div class="support__container container">
+                <article class="support__info">
+                    <h1 class="section__title">
+                        We're Here to Help <br>
+                        <span>Support</span>
+                    </h1>
+                    <p class="support__description">
+                        Get expert support when you need it most. Whether it's troubleshooting connectivity issues, setting up new devices, or optimizing your network, our team is available to assist you. We offer on-site visits, remote support, and comprehensive maintenance plans to keep your technology running smoothly.
+                    </p>
+                </article>
+
+                <article class="svg__img support__img" id="img3"></article>
+            </div>
+        </section>
+
+        <section class="services section" id="services">
+            <h1 class="section__title section__title-center">
+                What We Offer <br>
+                <span>Services</span>
+            </h1>
+
+            <div class="services__container container">
+                <article class="services__info">
+                    <h3 class="services__title">Home Tech Support</h3>
+                    <i class="services__icon bi bi-house-gear"></i>
+                    <p class="services__description">Complete home technology solutions including device setup, smart home integration, computer repair, and troubleshooting. We make your home technology work seamlessly together.</p>
+                    <div>
+                        <a class="button button-link" href="#contact">learn more</a>
+                    </div>
+                </article>
+                <article class="services__info">
+                    <h3 class="services__title">Networking Solutions</h3>
+                    <i class="services__icon bi bi-router"></i>
+                    <p class="services__description">Professional network design, installation, and optimization. From Wi-Fi setup to enterprise networking, we ensure fast, secure, and reliable connectivity throughout your space.</p>
+                    <div>
+                        <a class="button button-link" href="#contact">learn more</a>
+                    </div>
+                </article>
+                <article class="services__info">
+                    <h3 class="services__title">Communication & Internet</h3>
+                    <i class="services__icon bi bi-telephone"></i>
+                    <p class="services__description">Telephony systems, VoIP setup, internet configuration, and unified communications. Stay connected with reliable phone and internet solutions tailored to your needs.</p>
+                    <div>
+                        <a class="button button-link" href="#contact">learn more</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="app section" id="app">
+            <div class="app__container container">
+                <article class="app__info">
+                    <h2 class="section__title">
+                        Book Service Online <br>
+                        <span>Quick & Easy</span>
+                    </h2>
+                    <p class="app__description">Schedule your tech support appointment online or call us directly. We offer flexible scheduling, same-day service, and emergency support to meet your needs. Get started today and experience hassle-free technology solutions.</p>
+                    <div class="app__buttons">
+                        <a class="button button-flex" href="#contact">
+                            <i class="bi bi-telephone"></i>
+                            Call Now
+                        </a>
+                    </div>
+                </article>
+
+                <article class="svg__img app__img" id="img4"></article>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="contact__container container">
+                <div>
+                    <article">
+                        <h2 class="contact__title section__title">Contact</h2>
+                        <p class="contact__description">Ready to solve your tech challenges? Get in touch with our team today. We're available for consultations, support requests, and service inquiries. Let us help you stay connected.</p>
+                    </article>
+                </div>
+
+                <div>
+                    <article>
+                        <ul class="contact__info">
+                            <li class="contact__address">
+                                Phone:
+                                <span class="contact__information">+1 - 555 - ALLTECH</span>
+                            </li>
+                            <li class="contact__address">
+                                Email:
+                                <span class="contact__information">support@alltechservices.com</span>
+                            </li>
+                            <li class="contact__address">
+                                Hours:
+                                <span class="contact__information">Mon-Fri 8AM-6PM, Sat 9AM-4PM</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div>
+                    <article>
+                        <div class="contact__button">
+                            <a class="button button-contact" href="mailto:support@alltechservices.com">Email Us</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="wave" id="wave">
+            <svg class="wave__svg" viewBox="0 0 1440 217" xmlns="http://www.w3.org/2000/svg"><path d="M 0,400 L 0,150 C 61.561538461538476,189.33076923076922 123.12307692307695,228.66153846153844 212,206 C 300.87692307692305,183.33846153846156 417.0692307692308,98.68461538461537 499,105 C 580.9307692307692,111.31538461538463 628.6,208.6 709,213 C 789.4,217.4 902.530769230769,128.91538461538462 997,93 C 1091.469230769231,57.08461538461538 1167.2769230769231,73.73846153846154 1238,92 C 1308.7230769230769,110.26153846153846 1374.3615384615384,130.13076923076923 1440,150 L 1440,400 L 0,400 Z"></path></svg>
+        </section>
+
+        <footer class="footer section">
+            <div class="footer__container container">
+                <article class="footer__content">
+                    <a href="#" class="footer__logo">
+                        <img src="src/images/logo.jpg" alt="AllTech Logo" class="footer__logo-img">
+                    </a>
+                    <p class="footer__description">Your trusted tech partner.</p>
+                </article>
+
+                <article class="footer__content">
+                    <h3 class="footer__title">Services</h3>
+                    <ul class="footer__links">
+                        <li><a href="#services" class="footer__link">Home Tech Support</a></li>
+                        <li><a href="#services" class="footer__link">Networking Solutions</a></li>
+                        <li><a href="#services" class="footer__link">Communication Setup</a></li>
+                        <li><a href="#services" class="footer__link">Internet Configuration</a></li>
+                    </ul>
+                </article>
+
+                <article class="footer__content">
+                    <h3 class="footer__title">Company</h3>
+                    <ul class="footer__links">
+                        <li><a href="#about" class="footer__link">About Us</a></li>
+                        <li><a href="#support" class="footer__link">Support</a></li>
+                        <li><a href="#contact" class="footer__link">Contact</a></li>
+                    </ul>
+                </article>
+
+                <article class="footer__social">
+                    <a href="#" class="footer__social-link">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a href="#" class="footer__social-link">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+                </article>
+            </div>
+
+            <p class="footer__copy">&#169; 2026 AllTech. All Rights Reserved.</p>
+        </footer>
+
+        <a class="scrollup" id="scroll-up" href="#home">
+            <i class="scrollup__icon bi bi-arrow-up"></i>
+        </a>
+    </body>
+
+</html>
